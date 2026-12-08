@@ -15,3 +15,4 @@ require("./call-transcript.test");
 require("./twilio-request-auth.test");
 require("./session-admission.test");
 require("./agent-rules-and-voice-language.test");
+require("./agent-outbound-opening.test");
